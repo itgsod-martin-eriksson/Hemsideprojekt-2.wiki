@@ -9,4 +9,6 @@ Inom Kök/Områdesspecialisering så fokuseras utbildningen på minst ett och ma
 
 ###Bakgrund###
 
-Under 2010 så gick ett flertal entrepenörer ihop tillsammans med en av landets bästa kockar för att kunna skapa en elitskola för att kunna utbilda bättre kökspersonal och professionella kockar. Först var det tänkt att Leif Mannerström skulle vara med och skapa programmet för Restaurang-eleverna men i sista stund så backade han ur då han inte ville lägga ner så mycket tid på en skola. Nu var entreprenörerna tvungna att hitta en ny stjärnkock och då så fick dem ett brev från den brittiska stjärnkocken Gordon Ramsay där han erbjöd sig att hjälpa till att skapa ett program för Restaurang-eleverna om skolan blev döpt efter han och att han hade möjlighet att handplocka elever till sina restauranger runt om i världen.
+Under 2010 så gick ett flertal entrepenörer ihop tillsammans med en av landets bästa kockar för att kunna skapa en elitskola för att kunna utbilda bättre kökspersonal och professionella kockar. Först var det tänkt att Leif Mannerström skulle vara med och skapa programmet för Restaurang-eleverna men i sista stund så backade han ur då han inte ville lägga ner så mycket tid på en skola.
+
+ Nu var entreprenörerna tvungna att hitta en ny stjärnkock och då så fick dem ett brev från den brittiska stjärnkocken Gordon Ramsay där han erbjöd sig att hjälpa till att skapa ett program för Restaurang-eleverna om skolan blev döpt efter han och att han hade möjlighet att handplocka elever till sina restauranger runt om i världen.
