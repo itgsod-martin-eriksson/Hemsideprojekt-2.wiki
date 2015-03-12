@@ -1,7 +1,7 @@
 #Målgrupp, Personas och Scenarion#
 
 ###Målgrupp###
-Den målgruppen som hemsidan kommer rikta sig mot kommer att vara skolans elever samt högstadieelever som  i framtiden vill söka till denna skola. Föräldrar kommer även kunna läsa lite om skolan och evenemang som sker skolan på skolan. För de som är intresserade att gå kvällskurser och lära sig lite om matlagning .  
+Den målgruppen som hemsidan kommer rikta sig mot kommer att vara skolans elever samt högstadieelever som  i framtiden vill söka till denna skola. Föräldrar kommer även kunna läsa lite om skolan och evenemang som sker skolan på skolan. För de som är intresserade att gå kvällskurser och lära sig lite om matlagning så finns det för personer mellan 20-30år.  
 
 ###Personas###
 **Elin Jansson** 17, bor i centrala Västerås, gillar att baka och har ett intresse för hästar. Elin är även elev på skolan och går sitt andra år på GRCA(Gordon Ramsay's Cooking Academy) och spenderar större delen av sina dagar på i skolan.
@@ -10,6 +10,6 @@ Den målgruppen som hemsidan kommer rikta sig mot kommer att vara skolans elever
 
 **Marcus Wallén** 15, bor i Sala, går på Åkraskolan och har ett brinnande matintresse. Marcus är den bästa i sin klass på hemkunskap och vill i framtiden jobba på en restaurang utomlands. På fritiden så läser han böcker och kollar på videor online för att bli bättre. En av hans största Idoler är Gordon Ramsay och Marcus följer hans program nästan slaviskt för att lära sig nya maträtter att testa på.
 
-
+**Yasmine Laghmari** 26, bor i utkanten av Västerås, jobbar som revisor och odlar egna frukter och grönsaker på fritiden. Yasmine är även intresserad av matlagning men hon är än inte så bra på det som hon själv velat vara.
 
 ###Scenarion###
