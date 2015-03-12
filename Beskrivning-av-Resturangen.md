@@ -5,7 +5,9 @@ Skolan jag kommer att skapa heter Gordon Ramsay's Cooking Academy och kommer var
 
 Inom Kök/Internationell så fokuseras utbildningen på utlandet och språk vilket innebär att man får välja ett land och en cuisine som man vill specialisera sig på t.ex. den japanska cuisine:n.
 
-Inom Kök/Områdesspecialisering så fokuseras utbildningen på minst ett och max tre områden där eleven kommer att få arbeta extra mycket kunskap inom det/dem område/områden som eleven väljer. Ett exempel är att man kan välja att specialisera sig på skaldjur och fisk.
+Inom Kök/Områdesspecialisering så fokuseras utbildningen på minst ett och max tre områden där eleven kommer att få arbeta extra mycket kunskap inom det/dem område/områden som eleven väljer. Ett exempel är att man kan välja att specialisera sig på skaldjur och fisk. 
+
+Restaurangen ligger i centrala Västerås i en skyskrapa.
 
 ###Bakgrund###
 
