@@ -7,7 +7,7 @@ Inom Kök/Internationell så fokuseras utbildningen på utlandet och språk vilk
 
 Inom Kök/Områdesspecialisering så fokuseras utbildningen på minst ett och max tre områden där eleven kommer att få arbeta extra mycket kunskap inom det/dem område/områden som eleven väljer. Ett exempel är att man kan välja att specialisera sig på skaldjur och fisk. 
 
-Restaurangen ligger i centrala Västerås i en skyskrapa.
+Restaurangen ligger i en skyskrapa i centrala Västerås.
 
 ###Bakgrund###
 
