@@ -1,13 +1,15 @@
 #Målgrupp, Personas och Scenarion#
 
 ###Målgrupp###
-Den målgruppen som hemsidan kommer rikta sig mot kommer att vara skolans elever samt högstadieelever som  i framtiden vill söka till denna skola. Föräldrar kommer även kunna läsa lite om skolans aktiviteter och evenemang på skolans startsida i nyhetsfeeden. 
+Den målgruppen som hemsidan kommer rikta sig mot kommer att vara skolans elever samt högstadieelever som  i framtiden vill söka till denna skola. Föräldrar kommer även kunna läsa lite om skolan och evenemang som sker skolan på skolan. För de som är intresserade att gå kvällskurser och lära sig lite om matlagning .  
 
 ###Personas###
 **Elin Jansson** 17, bor i centrala Västerås, gillar att baka och har ett intresse för hästar. Elin är även elev på skolan och går sitt andra år på GRCA(Gordon Ramsay's Cooking Academy) och spenderar större delen av sina dagar på i skolan.
 
 **Vincent Matzerati** 43, bor i Västerås, är VD för Biotronic och är en hängiven fotbollssupporter. Vincent har en son som går på GRCA och han är mycket stolt i att han lyckats så bra och att han lyckats följa sina drömmar. 
 
- 
+**Marcus Wallén** 15, bor i Sala, går på Åkraskolan och har ett brinnande matintresse. Marcus är den bästa i sin klass på hemkunskap och vill i framtiden jobba på en restaurang utomlands. På fritiden så läser han böcker och kollar på videor online för att bli bättre. En av hans största Idoler är Gordon Ramsay och Marcus följer hans program nästan slaviskt för att lära sig nya maträtter att testa på.
+
+
 
 ###Scenarion###
