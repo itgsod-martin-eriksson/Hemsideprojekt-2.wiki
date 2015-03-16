@@ -13,3 +13,5 @@ Den målgruppen som hemsidan kommer rikta sig mot kommer att vara skolans elever
 **Yasmine Laghmari** 26, bor i utkanten av Västerås, jobbar som revisor och odlar egna frukter och grönsaker på fritiden. Yasmine är även intresserad av matlagning men hon är än inte så bra på det som hon själv velat vara.
 
 ###Scenarion###
+
+**Scenario 1:** Elin vaknar upp på morgonen och märker att hon försovit sig. Hon skyndar sig med att klä på sig och äta frukost och sedan så sprang hon till bussen för att inte komma för sent till skolan. När hon satt sig på bussen så tog hon upp sin dator och gick in på skolans hemsida för att kolla vilken lektion hon hade 
