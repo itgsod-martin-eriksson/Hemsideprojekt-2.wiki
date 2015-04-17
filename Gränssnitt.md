@@ -16,4 +16,6 @@ Den målgruppen som hemsidan kommer rikta sig mot kommer att vara skolans elever
 
 **Scenario 1:** Elin vaknar upp på morgonen och märker att hon försovit sig. Hon skyndar sig med att klä på sig och äta frukost och sedan så sprang hon till bussen för att inte komma för sent till skolan. När hon satt sig på bussen så tog hon upp sin dator och gick in på skolans hemsida för att kolla vilken lektion hon hade så att hon kunde förbereda sig och läsa instruktionerna.
 
-**Scenario 2:** Vincent sitter på sitt kontor och gör klart det sista innan han kan åka hem. Han läser igenom dem sista statusrapporterna
+**Scenario 2:** Vincent sitter på sitt kontor och gör klart det sista innan han kan åka hem. Han läser igenom dem sista statistiska rapporterna ifrån gårdagens börs mättning för att se om företagets värde har stigit då han kommer på att hans son förra veckan hade gjort ett historia projekt som han aldrig fick se resultatet på. Vincent går in på GRCA's sidan och sedan så loggar han in med sitt förälderkonto på skolans sida. Sedan klickar han in på Studiestatus och så ser han att hans son har fått A på sitt projekt.
+
+**Scenario 3:**
